@@ -48,7 +48,7 @@ export default function Footer() {
                 alt="Universal College of Business and Management"
                 width={180}
                 height={112}
-                className="object-contain rounded-lg"
+                className="object-contain"
               />
             </div>
             <p className="text-[13.5px] leading-[1.7] mb-5">
