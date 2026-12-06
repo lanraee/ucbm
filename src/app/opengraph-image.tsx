@@ -17,84 +17,26 @@ export default async function OgImage() {
           width: 1200,
           height: 630,
           display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-          background: '#1e0e30',
-          padding: '64px 72px',
+          alignItems: 'center',
+          background: '#ffffff',
+          padding: '48px 72px',
           fontFamily: 'Georgia, serif',
+          borderBottom: '14px solid #c9a84c',
         }}
       >
-        {/* Top row: logo + gold accent */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={logoSrc} alt="UCBM" width={160} height={76} style={{ objectFit: 'contain' }} />
-          <div style={{ flex: 1, height: 2, background: 'rgba(201,168,76,0.35)', display: 'flex' }} />
-        </div>
-
-        {/* Main content */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
-          <div
-            style={{
-              fontSize: 54,
-              fontWeight: 700,
-              color: '#ffffff',
-              lineHeight: 1.15,
-              letterSpacing: '-0.5px',
-              maxWidth: 920,
-              display: 'flex',
-            }}
-          >
-            Universal College of Business and Management
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={logoSrc} alt="UCBM" width={500} height={309} style={{ objectFit: 'contain' }} />
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 18, marginLeft: 56, flex: 1 }}>
+          <div style={{ fontSize: 46, fontWeight: 700, color: '#0f2347', lineHeight: 1.15, display: 'flex' }}>
+            Study in the UK
           </div>
-          <div
-            style={{
-              fontSize: 25,
-              color: '#c9a84c',
-              letterSpacing: '0.5px',
-              display: 'flex',
-            }}
-          >
+          <div style={{ fontSize: 24, color: '#9a7a1c', display: 'flex' }}>
             Business · Leadership · Health Care · Hospitality · Entrepreneurship
           </div>
-          <div
-            style={{
-              fontSize: 21,
-              color: 'rgba(255,255,255,0.65)',
-              marginTop: 4,
-              display: 'flex',
-            }}
-          >
-            Full-Time, Part-Time, ODL and Online Programmes — United Kingdom
+          <div style={{ fontSize: 21, color: '#4b5563', display: 'flex' }}>
+            Full-Time, Part-Time, ODL and Online Programmes
           </div>
-        </div>
-
-        {/* Bottom row */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <div
-            style={{
-              fontSize: 19,
-              color: 'rgba(255,255,255,0.45)',
-              letterSpacing: '1px',
-              textTransform: 'uppercase',
-              display: 'flex',
-            }}
-          >
-            ucbm.co.uk
-          </div>
-          <div
-            style={{
-              background: '#c9a84c',
-              color: '#1e0e30',
-              fontSize: 18,
-              fontWeight: 700,
-              padding: '12px 28px',
-              borderRadius: 6,
-              letterSpacing: '0.5px',
-              display: 'flex',
-            }}
-          >
-            Enrol Today
-          </div>
+          <div style={{ fontSize: 19, color: '#6b7280', letterSpacing: '1px', display: 'flex' }}>ucbm.co.uk</div>
         </div>
       </div>
     ),

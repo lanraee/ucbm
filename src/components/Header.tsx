@@ -26,8 +26,8 @@ export default function Header() {
           <Image
             src="/logo.png"
             alt="Universal College of Business and Management"
-            width={155}
-            height={73}
+            width={130}
+            height={81}
             className="object-contain"
             priority
           />
