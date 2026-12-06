@@ -47,7 +47,7 @@ export default function Footer() {
                 src="/logo-footer.png"
                 alt="Universal College of Business and Management"
                 width={180}
-                height={85}
+                height={112}
                 className="object-contain rounded-lg"
               />
             </div>
